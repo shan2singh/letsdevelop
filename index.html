@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Let’s Develop — Technology &amp; Architectural Design Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Razorpay Checkout SDK -->
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="brand">
+        <span class="brand-icon">&lt;/&gt;</span>
+        <span class="brand-text">Let’s <span>Develop</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#exclusions">What We Don't Do</a>
+        <a href="#booking">Book Order</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="nav-link-btn" id="myOrdersNavBtn">My Bookings</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="authBtn">Login / Sign Up</button>
+        <button type="button" class="menu-toggle" id="navToggle" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Local Wallpaper ('background.png') -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge">Let’s Develop &mdash; Technology &amp; Architectural Design Solutions</div>
+        <h1>We Build Your Digital &amp; Architectural Design Ideas.</h1>
+        <p>
+          Professional business websites, custom web applications, and precision residential &amp; commercial building floor plans—engineered with transparent pricing and fast turnaround.
+        </p>
+        <div class="hero-cta">
+          <a href="#booking" class="btn btn-primary">Book Your Order</a>
+          <a href="https://wa.me/917765895851?text=Hello%20Let's%20Develop,%20I%20would%20like%20to%20book%20a%20service." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            WhatsApp: 77658 95851
+          </a>
+          <a href="tel:+919399375483" class="btn btn-secondary">
+            Call: 93993 75483
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <strong>&#8377;9,999 Website</strong>
+            <span>3 Days + 2 Updates/Wk (1 Yr)</span>
+          </div>
+          <div>
+            <strong>&#8377;10 / Sq.Ft</strong>
+            <span>Floor Plans in 3 Days</span>
+          </div>
+          <div>
+            <strong>Mobile Apps</strong>
+            <span>Coming Soon</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="glass-panel">
+          <div class="panel-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+            <span class="panel-title">lets-develop // solutions-hub</span>
+          </div>
+          <div class="panel-body">
+            <div class="preview-box web-box">
+              <span class="tag">Active &bull; 3 Days Delivery</span>
+              <h4>Website Development &mdash; &#8377;9,999</h4>
+              <p>Professional business &amp; custom websites, web apps, plus 2 updates per week for 1 full year.</p>
+            </div>
+            <div class="preview-box civil-box">
+              <span class="tag civil">Active &bull; 3 Days Delivery</span>
+              <h4>Architectural Floor Plan Design &mdash; &#8377;10/sq.ft</h4>
+              <p>Residential and commercial building plans priced cleanly at &#8377;10 per sq.ft.</p>
+            </div>
+            <div class="coming-soon-strip">
+              <span class="soon-pill">Coming Soon</span>
+              <span>Mobile App Development (Android &amp; iOS)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Core Services</span>
+        <h2>Technology &amp; Architectural Design Solutions</h2>
+        <p>Focused engineering and architectural design with transparent pricing and fast turnaround times.</p>
+      </div>
+
+      <div class="services-grid-2">
+        <!-- 1. Website Development -->
+        <article class="service-card featured">
+          <div class="card-badge">3 Days Delivery</div>
+          <div class="service-icon web-icon">&lt;/&gt;</div>
+          <h3>1. Website Development</h3>
+          <div class="price-tag">&#8377;9,999 <span>/ complete website</span></div>
+          <p class="service-desc">
+            Professional business websites, custom websites, responsive designs, and web applications built for reliability and performance.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Delivery Time:</strong> 3 Days</li>
+            <li><strong>Included Support:</strong> 2 updates in website per week for 1 year</li>
+            <li><strong>Includes:</strong> Custom responsive layout, domain setup support, and secure booking integration</li>
+          </ul>
+          <button type="button" class="btn btn-primary btn-full select-plan-btn" data-category="web">
+            Book Website Development (&#8377;9,999)
+          </button>
+        </article>
+
+        <!-- 2. Architectural Floor Plan Design -->
+        <article class="service-card featured civil-border">
+          <div class="card-badge civil-badge">3 Days Delivery</div>
+          <div class="service-icon civil-icon">&#9635;</div>
+          <h3>2. Architectural Floor Plan Design</h3>
+          <div class="price-tag civil-price">&#8377;10 <span>/ sq.ft</span></div>
+          <p class="service-desc">
+            Residential and commercial building floor plans crafted with civil engineering precision, space optimization, and structural clarity.
+          </p>
+          <ul class="feature-list">
+            <li><strong>Delivery Time:</strong> 3 Days</li>
+            <li><strong>Pricing Model:</strong> Flat &#8377;10 per sq.ft based on building area</li>
+            <li><strong>Includes:</strong> Residential &amp; commercial floor layouts with accurate dimensions</li>
+          </ul>
+          <button type="button" class="btn btn-civil btn-full select-plan-btn" data-category="floorplan">
+            Calculate Sq.Ft &amp; Book Floor Plan
+          </button>
+        </article>
+      </div>
+
+      <!-- Coming Soon Notice for Mobile Apps -->
+      <div class="coming-soon-banner">
+        <span class="soon-badge">Coming Soon</span>
+        <p>
+          <strong>Mobile App Development:</strong> Android and iOS applications, including publishing support for Google Play and Apple App Store, are currently under development and will be launching soon.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Will NOT Provide (Excluded Services Policy) -->
+  <section id="exclusions" class="section bg-light">
+    <div class="container">
+      <div class="scope-box">
+        <div class="scope-info">
+          <span class="section-tag">Service Boundaries</span>
+          <h3>What We Will NOT Provide</h3>
+          <p>
+            To maintain strict engineering quality and fast 3-day delivery, <strong>Let’s Develop</strong> focuses exclusively on software/web development and architectural floor plans.
+          </p>
+        </div>
+        <div class="not-provided-card">
+          <h4>Excluded Services (Not Provided):</h4>
+          <ul class="excluded-grid">
+            <li><span>&times;</span> Digital marketing</li>
+            <li><span>&times;</span> Social media management</li>
+            <li><span>&times;</span> Paid advertising</li>
+            <li><span>&times;</span> SEO campaigns</li>
+            <li><span>&times;</span> Lead generation</li>
+            <li><span>&times;</span> Business promotion</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking System Section -->
+  <section id="booking" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Customer Booking Portal</span>
+        <h2>Book Your Website or Architectural Floor Plan</h2>
+        <p>Select Website, Floor Plan, or Both—the form options and total price update automatically.</p>
+      </div>
+
+      <div class="booking-layout">
+        <form id="bookingForm" class="booking-form-card">
+          <div class="login-banner" id="bookingLoginNotice">
+            <span>You are browsing as a guest. Please log in with your mobile number or email to place &amp; track your order.</span>
+            <button type="button" class="btn btn-sm btn-primary" id="inlineLoginBtn">Login Now</button>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="serviceCategory">Select Service *</label>
+              <select id="serviceCategory" required>
+                <option value="web">Website Development — &#8377;9,999 (3 Days)</option>
+                <option value="floorplan">Architectural Floor Plan Design — &#8377;10 / sq.ft (3 Days)</option>
+                <option value="both">Both (Website Development + Floor Plan Design)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="turnaroundDisplay">Delivery &amp; Included Support</label>
+              <input type="text" id="turnaroundDisplay" readonly value="3 Days Delivery + 2 Updates/Week (1 Year)" />
+            </div>
+          </div>
+
+          <!-- Dynamic Website Options (Visible ONLY for 'Website' and 'Both') -->
+          <div id="websiteFieldsSection">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="websiteType">Website Category *</label>
+                <select id="websiteType">
+                  <option value="Business / Corporate Website">Business / Corporate Website</option>
+                  <option value="E-Commerce / Product Store">E-Commerce / Product Store</option>
+                  <option value="Custom Web Application">Custom Web Application</option>
+                  <option value="Portfolio / Service Booking Site">Portfolio / Service Booking Site</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="websiteScope">Desired Domain / Business Name *</label>
+                <input type="text" id="websiteScope" placeholder="e.g., mybusiness.in - Construction Firm" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Floor Plan Options (Visible ONLY for 'Floor Plan' and 'Both') -->
+          <div id="floorPlanFieldsSection" hidden>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="buildingType">Building Type *</label>
+                <select id="buildingType">
+                  <option value="Residential Building">Residential Building</option>
+                  <option value="Commercial Building">Commercial Building</option>
+                  <option value="Mixed-Use (Residential + Commercial)">Mixed-Use (Residential + Commercial)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="plotAreaSqft">Total Building Area (in Sq.Ft @ &#8377;10/sq.ft) *</label>
+                <input type="number" id="plotAreaSqft" min="100" step="10" value="1000" placeholder="e.g., 1200" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="floorPlanScope">Plot Dimensions, Facing &amp; Number of Floors *</label>
+                <input type="text" id="floorPlanScope" placeholder="e.g., 30x40 ft East-Facing, G+1 Floors, Patna" />
+              </div>
+              <div class="form-group">
+                <label for="rateDisplay">Floor Plan Rate &amp; Delivery</label>
+                <input type="text" id="rateDisplay" readonly value="&#8377;10 / sq.ft (3 Days Delivery)" />
+              </div>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="clientName">Your Full Name *</label>
+              <input type="text" id="clientName" placeholder="e.g., Rajesh Kumar" required />
+            </div>
+
+            <div class="form-group">
+              <label for="clientContact">Mobile Number or Email *</label>
+              <input type="text" id="clientContact" placeholder="e.g., 9876543210 or name@business.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="deliveryDate">Preferred Start Date *</label>
+              <input type="date" id="deliveryDate" required />
+            </div>
+            <div class="form-group">
+              <label for="projectNotes">Additional Requirements &amp; Specifications</label>
+              <input type="text" id="projectNotes" placeholder="Pages/features needed, reference websites, etc." />
+            </div>
+          </div>
+
+          <div class="checkout-bar">
+            <div class="total-box">
+              <span id="priceFormulaLabel">Fixed Website Price (3 Days + 2 Updates/Wk for 1 Yr)</span>
+              <strong id="estimatedTotal">&#8377;9,999</strong>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Proceed to Payment &rarr;</button>
+          </div>
+        </form>
+
+        <aside class="booking-sidebar">
+          <div class="info-card">
+            <h4>Direct Contact</h4>
+            <p>Call or message us directly on WhatsApp to discuss your project.</p>
+            <div class="contact-pills">
+              <a href="tel:+919399375483" class="pill-link">
+                <strong>Calling Number:</strong> +91 93993 75483
+              </a>
+              <a href="https://wa.me/917765895851" target="_blank" rel="noopener" class="pill-link whatsapp">
+                <strong>WhatsApp Number:</strong> +91 77658 95851
+              </a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <h4>Order Process</h4>
+            <ol class="steps-list">
+              <li><strong>Login:</strong> Sign in with your mobile number or email.</li>
+              <li><strong>Select Option:</strong> Choose Website, Floor Plan, or Both.</li>
+              <li><strong>Pay Online:</strong> Complete payment via Direct UPI or Razorpay.</li>
+              <li><strong>Fast Delivery:</strong> Website in 3 days; Floor Plan in 3 days.</li>
+            </ol>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Section -->
+  <section id="team" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Engineering Leadership</span>
+        <h2>Meet the Specialists Behind Let’s Develop</h2>
+        <p>Qualified engineering expertise across custom web applications and architectural building floor plans.</p>
+      </div>
+
+      <div class="team-grid">
+        <article class="profile-card">
+          <div class="profile-top">
+            <div class="avatar">SS</div>
+            <div>
+              <h3>Shantanu Singh</h3>
+              <p class="role">Website &amp; Software Development Lead</p>
+              <p class="location">Punpun, Patna - 804453</p>
+            </div>
+          </div>
+          <div class="profile-body">
+            <p class="profile-summary">
+              B.Tech in Electronics &amp; Communication (IIIT Naya Raipur) and Full-Stack Web Developer specializing in custom business websites, responsive front-end interfaces, and Java / Spring Boot / SQL web applications.
+            </p>
+            <div class="tags-cloud">
+              <span>HTML5 / CSS3 / JS</span>
+              <span>Java &amp; Spring Boot</span>
+              <span>SQL Databases</span>
+              <span>Custom Web Apps</span>
+            </div>
+            <div class="profile-footer">
+              <a href="mailto:shantanu001111@gmail.com">shantanu001111@gmail.com</a>
+              <a href="tel:+919399375483">+91 93993 75483</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="profile-card">
+          <div class="profile-top">
+            <div class="avatar civil-avatar">SH</div>
+            <div>
+              <h3>Shubham</h3>
+              <p class="role">Architectural Floor Plan &amp; Civil Design Lead</p>
+              <p class="location">Patna, Bihar</p>
+            </div>
+          </div>
+          <div class="profile-body">
+            <p class="profile-summary">
+              B.Tech in Civil Engineering (RTU, Kota) with site inspection experience at Magadha Developers—specializing in residential and commercial building floor plans, structural feasibility, and building code compliance.
+            </p>
+            <div class="tags-cloud">
+              <span>Residential Floor Plans</span>
+              <span>Commercial Layouts</span>
+              <span>Structural Feasibility</span>
+              <span>Building Code Compliance</span>
+            </div>
+            <div class="profile-footer">
+              <a href="mailto:shubhamsingh999101@gmail.com">shubhamsingh999101@gmail.com</a>
+              <a href="https://www.linkedin.com/in/shubham-949564245" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand footer-brand">
+          <span class="brand-icon">&lt;/&gt;</span>
+          <span class="brand-text">Let’s <span>Develop</span></span>
+        </a>
+        <p class="footer-desc">
+          Let’s Develop &mdash; Technology &amp; Architectural Design Solutions. Professional business websites, web applications, and residential/commercial floor plans.
+        </p>
+      </div>
+
+      <div>
+        <h4>Direct Contact</h4>
+        <ul class="footer-links">
+          <li><strong>Calling:</strong> <a href="tel:+919399375483">+91 93993 75483</a></li>
+          <li><strong>WhatsApp:</strong> <a href="https://wa.me/917765895851" target="_blank" rel="noopener">+91 77658 95851</a></li>
+          <li><strong>Email:</strong> <a href="mailto:shantanu001111@gmail.com">shantanu001111@gmail.com</a></li>
+          <li><strong>Location:</strong> Punpun, Patna - 804453</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Website Development (&#8377;9,999)</a></li>
+          <li><a href="#services">Floor Plan Design (&#8377;10/sq.ft)</a></li>
+          <li><a href="#exclusions">Excluded Services Policy</a></li>
+          <li><a href="#booking">Book an Order</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Let’s Develop. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/917765895851?text=Hi%20Let's%20Develop,%20I%20want%20to%20discuss%20a%20project." class="floating-wa" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- Customer Login / OTP Modal -->
+  <div class="modal-backdrop" id="authModal" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close="authModal">&times;</button>
+      <h3>Customer Login</h3>
+      <p class="modal-sub">Sign in with your 10-digit Indian mobile number or email to book orders and view invoices.</p>
+
+      <form id="authStep1Form">
+        <div class="form-group">
+          <label for="authName">Full Name *</label>
+          <input type="text" id="authName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="authIdentifier">Mobile Number or Email *</label>
+          <input type="text" id="authIdentifier" placeholder="10-digit mobile number or email" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="sendOtpBtn">Send Verification Code</button>
+      </form>
+
+      <form id="authStep2Form" hidden>
+        <div class="otp-notice" id="otpNoticeBox">
+          Verification code sent to <strong id="sentToTarget"></strong>.
+        </div>
+        <div class="form-group">
+          <label for="otpInput">Enter Verification Code *</label>
+          <input type="text" id="otpInput" maxlength="6" placeholder="Enter OTP" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="verifyOtpBtn">Verify &amp; Login</button>
+        <button type="button" class="btn btn-outline btn-full" id="backToStep1Btn" style="margin-top:8px;">Change Number / Email</button>
+      </form>
+
+      <div id="loggedInPanel" hidden>
+        <p class="logged-in-msg">Signed in as <strong id="activeUserDisplay"></strong></p>
+        <button type="button" class="btn btn-outline btn-full" id="logoutBtn">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payment Modal -->
+  <div class="modal-backdrop" id="paymentModal" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close="paymentModal">&times;</button>
+      <h3>Complete Your Payment</h3>
+      <div class="order-summary-box" id="paymentSummaryBox"></div>
+
+      <div class="payment-methods">
+        <label class="pay-option">
+          <input type="radio" name="payMethod" value="direct_upi" checked />
+          <span>Direct UPI Transfer (GPay / PhonePe / Paytm &mdash; 0% Fee)</span>
+        </label>
+        <label class="pay-option">
+          <input type="radio" name="payMethod" value="razorpay" />
+          <span>Razorpay Online Checkout (UPI / Cards / NetBanking)</span>
+        </label>
+      </div>
+
+      <!-- Direct UPI Panel -->
+      <div class="upi-box" id="directUpiPanel">
+        <p>Pay to UPI ID: <strong id="merchantUpiText"></strong></p>
+        <div style="margin:10px 0;text-align:center;">
+          <img id="upiQrImage" alt="Scan UPI QR to Pay" style="width:160px;height:160px;border-radius:8px;border:1px solid #cbd5e1;" />
+        </div>
+        <a id="upiDeepLinkBtn" href="#" class="btn btn-outline btn-full" style="margin-bottom:10px;">
+          Open UPI App on Mobile
+        </a>
+        <div class="form-group" style="margin-bottom:4px;">
+          <label for="upiUtrInput">Enter 12-Digit UPI Transaction / UTR ID *</label>
+          <input type="text" id="upiUtrInput" maxlength="20" placeholder="e.g., 432891045612" />
+        </div>
+        <small>After paying via any UPI app, paste the 12-digit UTR/Ref number above to confirm.</small>
+      </div>
+
+      <!-- Razorpay Info Panel -->
+      <div class="upi-box" id="razorpayInfoPanel" hidden>
+        <p><strong>Instant Automated Payment</strong></p>
+        <small>Click below to open the secure Razorpay window and pay via UPI, Credit/Debit Card, or NetBanking.</small>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-full" id="confirmPaymentBtn" style="margin-top:12px;">
+        Confirm Payment &amp; Place Order
+      </button>
+    </div>
+  </div>
+
+  <!-- My Bookings Modal -->
+  <div class="modal-backdrop" id="ordersModal" hidden>
+    <div class="modal-card modal-wide">
+      <button type="button" class="modal-close" data-close="ordersModal">&times;</button>
+      <h3>My Bookings &amp; Invoices</h3>
+      <div id="ordersListContainer" class="orders-list"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
